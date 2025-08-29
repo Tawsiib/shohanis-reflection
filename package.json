@@ -1,0 +1,29 @@
+{
+  "name": "fcommerce",
+  "version": "1.0.0",
+  "description": "Modern e-commerce platform with scalable architecture",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "clean": "turbo run clean",
+    "web:dev": "cd apps/web && npm run dev",
+    "api:dev": "cd services/api && php artisan serve",
+    "web:build": "cd apps/web && npm run build",
+    "api:test": "cd services/api && php artisan test"
+  },
+  "devDependencies": {
+    "turbo": "^1.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "packageManager": "npm@9.0.0"
+}
